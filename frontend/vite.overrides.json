@@ -1,0 +1,7 @@
+{
+  "optimizeDeps": {
+    "include": [
+      "@fontsource/geist-sans"
+    ]
+  }
+}
