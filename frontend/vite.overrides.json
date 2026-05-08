@@ -1,8 +1,10 @@
 {
   "optimizeDeps": {
     "include": [
-      "@fontsource/geist-sans",
-      "react-helmet-async"
+      "react-helmet-async",
+      "react-fast-compare",
+      "invariant",
+      "shallowequal"
     ]
   }
 }

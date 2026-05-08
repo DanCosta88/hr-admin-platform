@@ -1,5 +1,24 @@
+---
+{
+  "session_count": 9,
+  "last_compacted": "",
+  "schema_version": 2
+}
+---
 
+# Project Memory
 
+## 🎯 Project Goal
+Replicate an HR website with all pages and functionality. The project involves implementing a complete HR web application with multiple pages including Team, Jobs, Blog, Contact, and job application workflows, with both frontend and backend integration.
+
+## 📦 Built Features
+- 2026-05-08: SEO optimization across 8 pages with react-helmet-async (2026-05-02)
+- 2026-05-08: Database schema tables for contact submissions, blog posts, jobs, and job applications (2026-05-02)
+
+## ⚠️ Known Issues / TODOs
+- Vite pre-bundling configuration requires explicit handling of CJS dependencies not auto-bundled by default
+
+## 📚 Recent Sessions
 ### Session 2026-05-02 14:20
 - Built full-stack dark modern HR consulting website with Next.js, Prisma, and PostgreSQL, including 8 public pages (Home, Services, Team, Jobs Portal, Blog, Contact) and admin panel with authentication
 - Implemented job listings with search/filter by location/type/category, job detail pages, and in-app application forms that persist to database
@@ -35,3 +54,15 @@
 • Created admin account (`admin@clearwaterhr.com` / `clearwaterhradmin`) in database with admin role and verified status for `/admin` panel access
 • Unified three CTA buttons ("Book free consultation", "Schedule a Consult", "Book Consultation") across navbar and hero to trigger same modal instead of separate page navigation
 • Implemented SHA-256 password hashing with fixed salt format (`salt:hash`) in database for admin credential verification
+
+### 2026-05-08 16:22
+- Added SEO integration using react-helmet-async to all 8 public pages with optimized titles, meta descriptions, Open Graph, and Twitter Card tags
+- Added JSON-LD structured data for Organization and LocalBusiness on homepage
+- Verified backend API endpoints (/api/v1/contact, /api/v1/blog, /api/v1/jobs, /api/v1/applications) are active
+- Added missing database schema tables (contact_submissions, blog_posts, jobs, job_applications) to ensure proper creation on startup
+
+### 2026-05-08 16:25
+- Diagnosed and resolved Vite pre-bundling issue with `react-fast-compare` (CJS module dependency of `react-helmet-async`)
+- Added `react-fast-compare` and related sub-modules to Vite pre-bundling configuration
+- Removed unused `@fontsource/geist-sans` dependency
+- Confirmed all backend tables and routes exist and are populated; no backend changes required
