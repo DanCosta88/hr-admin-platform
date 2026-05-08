@@ -3,6 +3,7 @@ import { motion } from 'motion/react';
 import { Link } from 'react-router-dom';
 import NavBar from '@/components/NavBar';
 import Footer from '@/components/Footer';
+import SEO from '@/components/SEO';
 
 const team = [
   { name: 'Sarah Chang, MA, SHRM-SCP', title: 'CEO & Founder', initials: 'SC', gradient: 'from-blue-600 to-blue-800', bio: 'Almost 20 years in HR. Spent years at large global corporations in aerospace defense and public accounting, then 10 years in HR consulting. Helps companies navigate challenges to build scalable people organizations. Works with C-suite leaders on operational efficiency, org design, and competitive compensation.' },
@@ -51,6 +52,11 @@ function TeamCard({ member }: { member: typeof team[0] }) {
 export default function TeamPage() {
   return (
     <div className="bg-black min-h-screen">
+      <SEO
+        title="Leadership Team & HR Consultants"
+        description="Meet the Clearwater HR team — 12 seasoned HR professionals with 15–25+ years of experience each, including former CHROs, HR Directors, and senior recruiters across all industries."
+        canonical="/team"
+      />
       <NavBar />
       <div className="pt-16">
         <section className="py-24 px-6 text-center relative overflow-hidden">

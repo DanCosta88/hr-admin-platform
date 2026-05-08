@@ -1,7 +1,8 @@
 {
   "optimizeDeps": {
     "include": [
-      "@fontsource/geist-sans"
+      "@fontsource/geist-sans",
+      "react-helmet-async"
     ]
   }
 }

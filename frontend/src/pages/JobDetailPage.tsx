@@ -12,6 +12,7 @@ import {
 } from '@/components/ui/dialog';
 import NavBar from '@/components/NavBar';
 import Footer from '@/components/Footer';
+import SEO from '@/components/SEO';
 
 export const route = { path: 'jobs/:id' };
 

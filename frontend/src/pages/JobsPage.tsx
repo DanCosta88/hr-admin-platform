@@ -4,6 +4,7 @@ import { MapPin, DollarSign, Briefcase, Tag, Search } from 'lucide-react';
 import { motion } from 'motion/react';
 import NavBar from '@/components/NavBar';
 import Footer from '@/components/Footer';
+import SEO from '@/components/SEO';
 
 interface Job {
   id: number;

@@ -4,6 +4,7 @@ import { Link } from 'react-router-dom';
 import { Briefcase, BarChart3, Search, ChevronDown, ChevronUp, Check } from 'lucide-react';
 import NavBar from '@/components/NavBar';
 import Footer from '@/components/Footer';
+import SEO from '@/components/SEO';
 
 const services = [
   {
@@ -75,6 +76,11 @@ function FAQItem({ q, a }: { q: string; a: string }) {
 export default function ServicesPage() {
   return (
     <div className="bg-black min-h-screen">
+      <SEO
+        title="Fractional HR & People Operations Services"
+        description="Clearwater HR offers transparent, flexible pricing for fractional HR Generalist, HR Manager, and Recruiting services. Retainer and non-retainer hourly rates for businesses of all sizes."
+        canonical="/services"
+      />
       <NavBar />
       <div className="pt-16">
         <section className="py-24 px-6 text-center relative overflow-hidden">

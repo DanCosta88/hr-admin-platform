@@ -5,6 +5,7 @@ import { motion } from 'motion/react';
 import { toast, Toaster } from 'sonner';
 import NavBar from '@/components/NavBar';
 import Footer from '@/components/Footer';
+import SEO from '@/components/SEO';
 
 export const route = { path: 'blog/:slug' };
 

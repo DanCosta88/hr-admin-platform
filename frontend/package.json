@@ -42,6 +42,7 @@
     "motion": "^11.15.0",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
+    "react-helmet-async": "latest",
     "react-hook-form": "^7.50.0",
     "react-router-dom": "^6.22.0",
     "sonner": "latest",

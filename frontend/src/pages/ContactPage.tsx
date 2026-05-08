@@ -3,6 +3,7 @@ import { motion } from 'motion/react';
 import { Phone, Mail, MapPin, Clock, CheckCircle, AlertCircle, ArrowRight } from 'lucide-react';
 import NavBar from '@/components/NavBar';
 import Footer from '@/components/Footer';
+import SEO from '@/components/SEO';
 
 const inquiryTypes = ['General Inquiry', 'HR Consulting', 'Recruiting Support', 'Project-Based HR', 'HR Audit', 'Other'];
 
@@ -56,6 +57,11 @@ export default function ContactPage() {
 
   return (
     <div className="bg-black min-h-screen">
+      <SEO
+        title="Contact Clearwater HR | Book a Free Consultation"
+        description="Get in touch with Clearwater HR Consulting. Book a free consultation and discover how our fractional HR experts can support your business."
+        canonical="https://clearwaterhrconsulting.com/contact"
+      />
       <NavBar />
       <div className="pt-16">
         <section className="py-24 px-6 text-center">
